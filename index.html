@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>警備員現任教育：法令・実務遵守マスターガイド</title>
+    <style>
+        /* ご提示いただいたCSSをベースに最適化 */
+        :root {
+            --main: #2c3e50;
+            --danger: #d32f2f;
+            --warning: #f57c00;
+            --bg: #eceff1;
+        }
+
+        body { 
+            font-family: "Helvetica Neue", Arial, "Hiragino Sans", Meiryo, sans-serif; 
+            background: var(--bg); 
+            margin: 0; 
+            padding: 10px; 
+        }
+
+        .legal-encyclopedia { 
+            max-width: 1000px; 
+            margin: 0 auto; 
+            background: white; 
+            padding: 20px; 
+            border-radius: 12px; 
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1); 
+        }
+
+        header { 
+            text-align: center; 
+            border-bottom: 4px solid var(--main); 
+            margin-bottom: 20px; 
+        }
+
+        header h1 { 
+            font-size: 1.5rem; 
+            color: var(--main); 
+            margin: 10px 0; 
+        }
+
+        header p {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .category-nav { 
+            display: flex; 
+            flex-wrap: wrap; 
+            gap: 5px; 
+            margin-bottom: 25px; 
+        }
+
+        .c-btn { 
+            flex: 1; 
+            min-width: 120px; 
+            padding: 12px 5px; 
+            border: 2px solid var(--main); 
+            background: white; 
+            color: var(--main); 
+            border-radius: 8px; 
+            cursor: pointer; 
+            font-weight: bold; 
+            font-size: 0.8rem; 
+            transition: all 0.2s;
+        }
+
+        .c-btn.active { 
+            background: var(--main); 
+            color: white; 
+        }
+
+        .tab-sec { display: none; }
+        .tab-sec.active { 
+            display: block; 
+            animation: fadeIn 0.3s ease; 
+        }
+
+        @keyframes fadeIn { 
+            from { opacity: 0; transform: translateY(5px); } 
+            to { opacity: 1; transform: translateY(0); } 
+        }
+
+        .card-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+            gap: 15px; 
+        }
+
+        .item { 
+            padding: 15px; 
+            border-radius: 8px; 
+            border: 1px solid #ddd; 
+            background: #fafafa; 
+            transition: transform 0.2s;
+        }
+
+        .item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        .item h3 { 
+            margin: 0 0 10px 0; 
+            font-size: 1rem; 
+            border-left: 5px solid #ccc; 
+            padding-left: 10px; 
+        }
+
+        .item p { 
+            margin: 0; 
+            font-size: 0.85rem; 
+            line-height: 1.6; 
+        }
+
+        .red { border-top: 5px solid var(--danger); }
+        .red h3 { color: var(--danger); border-left-color: var(--danger); }
+        
+        .orange { border-top: 5px solid var(--warning); }
+        .orange h3 { color: #e65100; border-left-color: var(--warning); }
+
+        .notice-box { 
+            background: #fffde7; 
+            border: 2px solid #fbc02d; 
+            padding: 15px; 
+            border-radius: 8px; 
+            margin-bottom: 20px; 
+            text-align: center; 
+        }
+
+        .notice-box h3 { color: #f57f17; margin: 0 0 5px 0; font-size: 1.1rem; }
+        .notice-box p { font-weight: bold; margin: 0; color: #333; font-size: 0.9rem; }
+
+        strong { color: var(--danger); text-decoration: underline; }
+
+        /* スマホ対応の調整 */
+        @media (max-width: 480px) {
+            .c-btn { min-width: 45%; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="legal-encyclopedia">
+    <header>
+        <h1>警備員現任教育：重点項目マスターガイド</h1>
+        <p>プロとしての誇りと法的知識で、現場の安全を守る</p>
+    </header>
+
+    <nav class="category-nav">
+        <button class="c-btn active" onclick="tab('c1')">基本原則・法令</button>
+        <button class="c-btn" onclick="tab('c2')">事故対応・応急</button>
+        <button class="c-btn" onclick="tab('c3')">出入管理・巡回</button>
+        <button class="c-btn" onclick="tab('c4')">不審者・不審物</button>
+        <button class="c-btn" onclick="tab('c5')">機器・システム</button>
+    </nav>
+
+    <section id="c1" class="tab-sec active">
+        <div class="notice-box">
+            <h3>⚠️ 最重要：権限の限界</h3>
+            <p>警備員は警察官ではない。<strong>「特別な権限」がない</strong>ことを常に自覚し、私人としての権利範囲を逸脱しないこと。</p>
+        </div>
+        <div class="card-grid">
+            <div class="item red"><h3>警備業法 第15条</h3><p>警備業務の適正な実施。他人の権利を侵害したり、正当な活動を妨害することは厳禁です。</p></div>
+            <div class="item red"><h3>遺失物横領罪</h3><p>拾得物を届けず自分のものにするのは犯罪。1円でも、学校の備品でも同様です。</p></div>
+            <div class="item orange"><h3>正当防衛の範囲</h3><p>過剰な反撃は自らが罪に問われます。あくまで「身を守るため」の最小限度を理解する。</p></div>
+            <div class="item orange"><h3>守秘義務</h3><p>業務上知り得た情報は退職後も漏らしてはならない。SNSへの投稿も厳禁です。</p></div>
+        </div>
+    </section>
+
+    <section id="c2" class="tab-sec">
+        <div class="card-grid">
+            <div class="item red"><h3>人命救助が最優先</h3><p>事故発生時、まずは負傷者の確認と救護。119番通報とAEDの確保を即座に行います。</p></div>
+            <div class="item red"><h3>現場保存の徹底</h3><p>警察が到着するまで現場の状況を変えない。証拠となるものを安易に触らないこと。</p></div>
+            <div class="item orange"><h3>5W1Hの報告</h3><p>「いつ、どこで、誰が、何を、なぜ、どのように」。パニックにならず正確な情報を伝達。</p></div>
+            <div class="item orange"><h3>二次災害の防止</h3><p>火災であれば初期消火、道路であれば後続車への警告など、被害の拡大を防ぐ措置を取る。</p></div>
+        </div>
+    </section>
+
+    <section id="c3" class="tab-sec">
+        <div class="notice-box">
+            <h3>💡 慣れは最大の敵</h3>
+            <p>「いつも通り」という思い込みを捨て、<strong>「今日は何かが違う」</strong>という視点で点検を行う。</p>
+        </div>
+        <div class="card-grid">
+            <div class="item red"><h3>確実な本人確認</h3><p>顔見知りであってもIDの確認を怠らない。情報の漏洩や不審者の侵入を水際で防ぐ。</p></div>
+            <div class="item red"><h3>施錠確認の徹底</h3><p>巡回時のドアチェックは指差し確認。半ドアや鍵の閉め忘れは犯罪を招きます。</p></div>
+            <div class="item orange"><h3>巡回経路の不規則化</h3><p>パターン化されると犯罪者に隙を突かれます。時間や順序を意図的に変える工夫を。</p></div>
+            <div class="item orange"><h3>五感の活用</h3><p>異音、異臭、不自然な温度変化など、機械では気づけない異常を察知する。</p></div>
+        </div>
+    </section>
+
+    <section id="c4" class="tab-sec">
+        <div class="card-grid">
+            <div class="item red"><h3>不審物には触れない</h3><p>「触らない、動かさない、踏まない」。爆発物や危険物の可能性を常に考慮する。</p></div>
+            <div class="item red"><h3>適切な距離の保持</h3><p>不審者への声掛けは、相手に反撃されない距離（2m以上）を保ち、斜めに立つ。</p></div>
+            <div class="item orange"><h3>声掛け（質問）の技術</h3><p>威圧せず、「何かお手伝いしましょうか？」といった接遇を通じた確認を行う。</p></div>
+            <div class="item orange"><h3>応援の要請</h3><p>一人で解決しようとせず、速やかに無線や電話で応援と報告を行う。</p></div>
+        </div>
+    </section>
+
+    <section id="c5" class="tab-sec">
+        <div class="card-grid">
+            <div class="item red"><h3>警報作動時の確認手順</h3><p>誤報と断定せず、常に実報（事件）の可能性を持って現場を確認する。</p></div>
+            <div class="item orange"><h3>カメラ監視の死角把握</h3><p>モニターで見えない「死角」を把握し、そこを重点的に巡回でカバーする。</p></div>
+            <div class="item orange"><h3>無線機・通信機の管理</h3><p>バッテリー残量の確認と、緊急時の予備連絡手段（携帯電話など）の確保。</p></div>
+            <div class="item orange"><h3>センサーの特性理解</h3><p>風や雨、小動物による誤作動の癖を知ることで、異常の判断精度を高める。</p></div>
+        </div>
+    </section>
+</div>
+
+<script>
+    // ご提示いただいたJS
+    function tab(id) {
+        // 全セクションからactiveを削除
+        document.querySelectorAll('.tab-sec').forEach(s => s.classList.remove('active'));
+        // 指定されたIDを表示
+        document.getElementById(id).classList.add('active');
+        
+        // 全ボタンからactiveを削除
+        document.querySelectorAll('.c-btn').forEach(b => b.classList.remove('active'));
+        // クリックされたボタンをアクティブに
+        event.currentTarget.classList.add('active');
+        
+        // ページ上部へスクロール
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+</script>
+
+</body>
+</html>
